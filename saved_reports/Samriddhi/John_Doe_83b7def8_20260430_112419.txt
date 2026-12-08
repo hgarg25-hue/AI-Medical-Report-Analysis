@@ -1,0 +1,23 @@
+🩺 Medical Report
+=============================================
+
+Patient Name: John Doe
+Patient ID: 83b7def8
+Doctor: Samriddhi
+Date: 20260430_112419
+
+📝 Doctor Remarks:
+No remarks provided
+
+🧪 Extracted Values:
+Hemoglobin: 10.5
+WBC: 9200.0
+Platelets: 190000.0
+
+🚨 Alerts:
+- {'Hemoglobin': 'Low (10.5)'}
+- 2
+- 🟢 LOW RISK – Stable
+
+💡 Suggestions:
+- Possible Anemia

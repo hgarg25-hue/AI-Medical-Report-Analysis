@@ -1,0 +1,23 @@
+🩺 Medical Report
+=============================================
+
+Patient Name: Neha gupta
+Patient ID: dfddc101
+Doctor: Samriddhi
+Date: 20260610_121041
+
+📝 Doctor Remarks:
+No remarks provided
+
+🧪 Extracted Values:
+Medicines: ['paracetamol', 'cetrizine']
+Dosage: ['500mg', '1 tablet', '10mg', '1 tablet']
+Symptoms: ['Fever', 'Cold']
+
+🚨 Alerts:
+No abnormalities
+
+💡 Suggestions:
+- Likely viral infection — rest and hydration advised.
+- Paracetamol prescribed — monitor temperature.
+- Allergic symptoms — antihistamine in use.

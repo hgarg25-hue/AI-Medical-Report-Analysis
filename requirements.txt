@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+pytesseract
+pdf2image
+pillow
+matplotlib
+streamlit
+opencv-python
+reportlab

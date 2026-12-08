@@ -1,0 +1,23 @@
+🩺 Medical Report
+=============================================
+
+Patient Name: John Doe
+Patient ID: c7f46cf6
+Doctor: Samriddhi
+Date: 20260428_173117
+
+📝 Doctor Remarks:
+cherry syrup
+
+🧪 Extracted Values:
+Hemoglobin: 10.5
+WBC: 9200.0
+Platelets: 190000.0
+
+🚨 Alerts:
+- {'Hemoglobin': 'Low (10.5)'}
+- 2
+- 🟢 LOW RISK – Stable
+
+💡 Suggestions:
+- Possible Anemia
