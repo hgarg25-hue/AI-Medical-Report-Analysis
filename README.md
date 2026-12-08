@@ -177,9 +177,13 @@ The application will open in your web browser.
   <img width="1920" height="1080" alt="Screenshot 2026-01-11 230528" src="https://github.com/user-attachments/assets/da99661c-8cce-4440-a6d0-71069b5cdf04" />
 
 - Blood Report Analysis
-- Abnormality Detection
-- Diagnosis Suggestions
-- Admin Dashboard
+  <img width="1920" height="1080" alt="Screenshot 2026-01-11 231351" src="https://github.com/user-attachments/assets/a3bcbf26-42da-4507-a74d-32699ac96057" />
+
+- Patient Priority Queue
+  <img width="905" height="266" alt="Screenshot 2026-05-27 132917" src="https://github.com/user-attachments/assets/4b03ac09-bc87-4a53-8807-33968f227983" />
+
+- Diagnosis Suggestions and Alerts
+  <img width="723" height="833" alt="Screenshot 2026-05-27 133905" src="https://github.com/user-attachments/assets/e582575a-9626-4ae5-b07b-f1b0dc9e4347" />
 
 
 ## 🔮 Future Enhancements
@@ -188,7 +192,7 @@ The application will open in your web browser.
 - Improved medical image analysis.
 - Patient history and report management.
 - Automated PDF report generation.
-- Patient risk scoring and urgency-based prioritization.
+- Patient risk scoring.
 - Database integration for medical records.
 - Improved authentication and security.
 - Enhanced NLP-based medical text analysis.
