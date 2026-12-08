@@ -1,5 +1,10 @@
 # 🩺 AI Medical Report Analysis System
 
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and research purposes only. The generated findings, alerts, and suggestions are preliminary and should not be considered a substitute for professional medical diagnosis or clinical judgment.
+
 ### AI-Powered Healthcare Application Using Python, Machine Learning & OCR
 
 ## 📌 Project Overview
@@ -201,9 +206,6 @@ The application will open in your web browser.
 
 To develop an AI-based system that explores the use of OCR, Machine Learning, and image processing for automating medical report extraction and preliminary analysis.
 
-## ⚠️ Disclaimer
-
-This project is developed for educational and research purposes only. The generated findings, alerts, and suggestions are preliminary and should not be considered a substitute for professional medical diagnosis or clinical judgment.
 
 ## 👩‍💻 Author
 
